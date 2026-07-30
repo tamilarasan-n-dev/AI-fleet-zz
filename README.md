@@ -15,6 +15,7 @@ Smart Equipment Rental Tracking System with AI-powered anomaly detection, demand
 
 ---
 
+
 ## Quick Start with Docker (Recommended)
 
 **One command** — sets up PostgreSQL, seeds 16,000+ records, starts the backend and frontend.
